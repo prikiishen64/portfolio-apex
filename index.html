@@ -209,6 +209,33 @@
   }
 }
   </style>
+  <style>
+  nav > ul {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+  }
+
+  nav > ul a {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  nav > ul a:hover {
+    color: var(--royal);
+  }
+
+  @media (min-width: 996px) {
+    #services .grid > .card:nth-child(4):last-child {
+      grid-column: 2;
+    }
+  }
+</style>
 </head>
 <body>
 

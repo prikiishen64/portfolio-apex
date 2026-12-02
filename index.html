@@ -139,12 +139,21 @@
       align-items: center; justify-content: space-between; padding: 0 48px; height: 68px;
     }
     .nav-logo img { height: 45px; width: auto; }
-    .nav-links { display: flex; gap: 28px; list-style: none; }
-    .nav-links a {
-      font-family: 'DM Mono', monospace; font-size: 0.75rem; letter-spacing: 0.1em;
-      text-transform: uppercase; color: var(--muted); text-decoration: none; transition: color 0.2s;
-    }
-    .nav-links a:hover { color: var(--royal); }
+.nav-logo {
+  display: flex;
+  flex: 0 0 50px;
+  height: 60px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.nav-logo img {
+  display: block;
+  width: 94px;
+  height: 94px;
+  flex: none;
+}.nav-links a:hover { color: var(--royal); }
     .nav-cta {
       font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase;
       background: linear-gradient(135deg, var(--royal), var(--mid)); color: #fff;
